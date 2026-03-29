@@ -1,0 +1,10 @@
+.env
+*.env
+.env.local
+__pycache__/
+*.pyc
+.DS_Store
+/data/
+*.pdf
+node_modules/
+.venv/
